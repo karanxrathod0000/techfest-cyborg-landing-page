@@ -1,0 +1,6 @@
+{
+  "name": "Techfest Cyborg Landing Page",
+  "description": "A responsive, visually stunning cyborg-themed landing page for Techfest IIT Bombay College Ambassadors.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
